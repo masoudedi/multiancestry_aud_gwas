@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Edizadeh
     given-names: Masoud
+    orcid: "https://orcid.org/0000-0001-9139-9632"
 repository-code: "https://github.com/masoudedi/aud-wgs-multiancestry"
 license: MIT
 version: "1.0.0"
@@ -16,4 +17,5 @@ preferred-citation:
   authors:
     - family-names: Edizadeh
       given-names: Masoud
+      orcid: "https://orcid.org/0000-0001-9139-9632"
   status: submitted
