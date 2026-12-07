@@ -75,7 +75,12 @@ and SAIGE images named in `workbench/config.py`.
 
 ## Citation
 
-Please cite the paper (see `CITATION.cff`).
+If you use this code, in whole or in part, or modify or redistribute it, please cite the paper:
+
+> *Whole-genome sequencing in a diverse US cohort expands the genetic architecture of alcohol use disorder*
+> (submitted; full reference to be added on publication).
+
+GitHub's "Cite this repository" button gives the reference from `CITATION.cff`.
 
 ## Licence
 
