@@ -8,6 +8,8 @@ authors:
 repository-code: "https://github.com/masoudedi/aud-wgs-multiancestry"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.24946270"
+date-released: "2026-12-07"
 preferred-citation:
   type: article
   title: "Whole-genome sequencing in a diverse US cohort expands the genetic architecture of alcohol use disorder"
