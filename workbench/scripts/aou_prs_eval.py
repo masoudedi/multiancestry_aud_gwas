@@ -18,7 +18,7 @@ No per-group counts other than total cases / controls (all >= 20) are written.
 
 Inputs:
   --scores-dir  directory with plink2 outputs prs_chr<c>_<anc>.sscore (cols=scoresums)
-  --targets     TSV per ancestry, prs_target_<anc>.tsv: IID, AUD, AUD_inout, PC1..PC10 (made in workbench notebook 12)
+  --targets     TSV per ancestry, prs_target_<anc>.tsv: IID, AUD, AUD_inout, PC1..PC10 (made in workbench notebook 11)
 Outputs: <out>.all.tsv (every score column), <out>.best_pt.tsv (best P+T threshold per group/phenotype/training/arm,
          chosen by r2l at the first K, as PGC-MDD reported the optimal threshold), <out>.log
 Usage: python3 aou_prs_eval.py --scores-dir scores/ --targets-dir targets/ --out prs_eval --K 0.103 0.2 0.3

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Summary-level files uploaded to the Workbench for the fine-mapping with the AoU LD reference (workbench notebook 11):
+Summary-level files uploaded to the Workbench for the fine-mapping with the AoU LD reference (workbench notebook 10):
 primary SuSiE-RSS of the meta-analyses, SuSiEx and the AoU-alone fine-mapping.
 
   finemap_regions_hg38.tsv   union of the loci of every AUD analysis below, each locus +- --flank (50 kb, as S2),

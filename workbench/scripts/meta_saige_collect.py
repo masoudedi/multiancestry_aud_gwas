@@ -7,7 +7,7 @@ Meta-SAIGE writes one file per chromosome: CHR GENE Group Pval MAC '#Rare Varian
 'P-value of Collapsed Ultra Rare'. Group = <annotation>_<max MAF> (annotations joined by '_', e.g.
 lof_spliceai_revel_0.01) or 'Cauchy'. Pval is the SKAT-O P value of the meta-analysis.
 
-The Meta-SAIGE run (workbench notebook 09) adds a union mask (--drop-masks, default lof_spliceai_missense_synonymous_revel_indel):
+The Meta-SAIGE run (workbench notebook 08) adds a union mask (--drop-masks, default lof_spliceai_missense_synonymous_revel_indel):
 Meta-SAIGE loads each gene through the widest mask and subsets the others from it, so without the union the masks
 outside lof_spliceai_revel (missense, synonymous, indel) would be empty. The union mask and Meta-SAIGE's own Cauchy
 row (which includes the union and the synonymous mask) are dropped here; the gene-level Cauchy is recomputed over the

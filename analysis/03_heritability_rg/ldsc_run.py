@@ -6,7 +6,7 @@ EUR/AFR/EAS, PAU EUR/SAS/cross-ancestry).
 
 Software: LDSC 1.0.1 (github.com/bulik/ldsc) in Docker (docker/ldsc-1.0.1; Python 2.7).
 LD scores (--ld):
-  aou     AoU v9 LD scores (workbench notebook 10): standard LDSC for EUR, EAS and SAS, cov-LDSC (10 PCs) for the
+  aou     AoU v9 LD scores (workbench notebook 09): standard LDSC for EUR, EAS and SAS, cov-LDSC (10 PCs) for the
           admixed AFR and AMR (--admixed-mode std for a sensitivity run)
   panukb  Pan-UKB (UKBB.<POP>.rsid.l2.ldscore.gz; HapMap3 SNPs; M_5_50); SAS -> CSA
   Cross-ancestry meta-analyses and the pooled AoU GWAS have no matching reference: they are run with EUR LD scores and
@@ -186,7 +186,7 @@ def main():
                  f"python {ver[0]}, numpy {ver[1]}, pandas {ver[2]}, scipy {ver[3]} ({PY})\n"
                  f"LD scores: {LD} ("
                  + ("Pan-UKB UKBB.ALL.ldscore.tar.gz" if LDSET == "panukb" else
-                    f"AoU v9 (workbench notebook 10); AFR/AMR {ADMIXED_MODE}") + ")\n"
+                    f"AoU v9 (workbench notebook 09); AFR/AMR {ADMIXED_MODE}") + ")\n"
                  f"sensitivity LD scores: {LD1KG} (1000G eur_w_ld_chr, Zenodo 8182036, tar.gz md5 e2f16343c4cfaa76caa7d0c03d26b489)\n")
         for pop in sorted(set(r["ld_pop"] for r in reg)):
             f = f"{LD}/{ldname(pop)}.rsid.l2.ldscore.gz"

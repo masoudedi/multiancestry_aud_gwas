@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Collect the exploratory cross-ancestry SuSiEx fine-mapping (workbench notebook 11) and compare it with the primary
+Collect the exploratory cross-ancestry SuSiEx fine-mapping (workbench notebook 10) and compare it with the primary
 within-ancestry fine-mapping (PolyFun + SuSiE-RSS with AoU LD; S17W_credible_sets_reported.tsv).
 
 SuSiEx (Yuan et al. 2024) settings: populations EUR, AFR, AMR, EAS (in that order); z from the AoU + PAU2

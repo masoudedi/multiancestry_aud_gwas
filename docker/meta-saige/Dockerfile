@@ -1,4 +1,4 @@
-# Meta-SAIGE (github.com/leelabsg/META_SAIGE) for the gene-based meta-analysis (workbench notebook 09). Pins the
+# Meta-SAIGE (github.com/leelabsg/META_SAIGE) for the gene-based meta-analysis (workbench notebook 08). Pins the
 # META_SAIGE and SKAT sources at the commits in META_SAIGE.COMMIT and SKAT.COMMIT and installs sqldf, which
 # RV_meta_GC.R loads.
 #   git clone https://github.com/leelabsg/META_SAIGE.git docker/meta-saige/src/META_SAIGE

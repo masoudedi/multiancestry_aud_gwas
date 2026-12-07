@@ -84,7 +84,7 @@ finals_mount = f"{MOUNT_BUCKET}/{VERSION}/03.finals"
 
 # dsub scripts are copied here and job logs are written here
 CODE_PATH = f"{my_bucket}/{VERSION}/codes"
-# exome PLINK files for the gene-based tests (notebook 06)
+# exome PLINK files for the gene-based tests (notebook 05)
 exome_plink = f"{my_bucket}/{VERSION}/plink_exome"
 exome_plink_mount = f"{MOUNT_BUCKET}/{VERSION}/plink_exome"
 LOG_PATH = f"{my_bucket}/{VERSION}/logging"
@@ -117,7 +117,7 @@ ancestry_aou = f"{MOUNT_CDR_STORAGE_PATH}/wgs/short_read/snpindel/aux/ancestry/a
 # Docker images for dsub jobs
 # ------------------------------------------------------------------------------
 # Docker Hub images, pulled through the Workbench Artifact Registry. regenie: REGENIE v4.0 + PLINK 2;
-# allofus: PLINK 2, bcftools, FlashPCA2, R + susieR; ldsc, remeta and meta-saige: see ../docker/.
+# allofus: PLINK 2, bcftools, R + susieR; ldsc, remeta and meta-saige: see ../docker/.
 DOCKER_USER = "masoud09119790694"
 REGENIE_IMAGE = f"{ARTIFACT_REGISTRY_DOCKER_REPO}/{DOCKER_USER}/regenie:latest"
 ALLOFUS_IMAGE = f"{ARTIFACT_REGISTRY_DOCKER_REPO}/{DOCKER_USER}/allofus:latest"

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Variant annotation for the gene-based tests, from the AoU Variant Annotation Table (VAT; dsub job, notebook 06).
+Variant annotation for the gene-based tests, from the AoU Variant Annotation Table (VAT; dsub job, notebook 05).
 Keeps canonical transcripts and variants with gnomAD and AoU maximum allele frequency < 2%, and assigns one label per
 variant-gene pair (see assign_consequence). Inputs and outputs are given as environment variables.
 """

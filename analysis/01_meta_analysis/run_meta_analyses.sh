@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Meta-analyses run outside the Workbench, on summary statistics (METAL 2011-03-25):
 #   AUD_AoU_PAU2_cross_noSAS        primary cross-ancestry meta-analysis: the per-ancestry AoU + PAU2 meta-analyses of
-#                                   EUR, AFR and EAS (Workbench notebook 05, raw METAL rows) + AoU AMR; SAMPLESIZE
+#                                   EUR, AFR and EAS (Workbench notebook 04, raw METAL rows) + AoU AMR; SAMPLESIZE
 #   AUD_inout_AoU_PAU2_cross_noSAS  the same for AUD-R
 #   {AUD,AUD_inout}_AoU_cross_noSAS AoU alone, EUR AFR AMR EAS; STDERR (log-OR); TotalN = summed per-variant N_eff
 #   PAU_AoU_PAU2_{eur,sas}          sensitivity: AoU AUD + PAU2 PAU (PAU2 PAU includes UK Biobank AUDIT-P)
@@ -9,7 +9,7 @@
 #   PAU_AoU_PAU2_cross_ancestry     the same + the PAU SAS meta (sensitivity, with SAS)
 # Each is followed by post_meta_qc.py, het_retest.py (SAMPLESIZE only) and the rsID-keyed GWS copies used by
 # independent_loci.py. The per-ancestry AUD / AUD-R meta-analyses, the 5-group cross-ancestry meta-analysis with AoU
-# SAS and the one without AoU AMR (sensitivity) are run on the Workbench (notebook 05, make_metal_inputs.py plan).
+# SAS and the one without AoU AMR (sensitivity) are run on the Workbench (notebook 04, make_metal_inputs.py plan).
 # Inputs:
 #   $WS   Workbench per-ancestry meta-analyses: <name>_QCed.tsv.gz (kept rows, full/) and <name>_QCed.removed.tsv.gz
 #   $G    annotated AoU GWAS files (annotate_regenie.py), prefix up to the ancestry

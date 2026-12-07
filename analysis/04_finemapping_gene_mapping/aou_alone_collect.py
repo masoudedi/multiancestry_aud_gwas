@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Collect the AoU-alone fine-mapping (workbench notebook 11) and compare it with the primary meta-analysis fine-mapping
+Collect the AoU-alone fine-mapping (workbench notebook 10) and compare it with the primary meta-analysis fine-mapping
 and, for AMR, with the exploratory SuSiEx sets.
 
 AoU-alone: SuSiE-RSS (L = 10, uniform prior) on each ancestry's AoU GWAS (all step-2 variants, MAF >= 1 %) with the

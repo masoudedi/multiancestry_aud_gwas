@@ -5,7 +5,7 @@ Rare-variant convergence for the candidate genes of the reported credible sets.
 Candidates: every gene named for a signal in S17W_gene_calls.tsv (s17w_gene_calls.py): gene call, coding, gene body,
 enhancer (alpha mass >= 0.5), ColocBoost, PGC high-confidence, SMR + colocalisation, FLAMES gene; plus the nearest
 protein-coding gene. Rare-variant tests: AoU Firth REGENIE gene-based results, exported for the fine-mapping
-candidate genes (workbench notebook 11: results/finemapping/rare_variant_s23/rare_variant_candidates_v2.tsv.gz;
+candidate genes (workbench notebook 10: results/finemapping/rare_variant_s23/rare_variant_candidates_v2.tsv.gz;
 statistics only where the mask allele count is >= 20).
 
 Per gene and ancestry (AUD; AUD-R as a secondary phenotype): the functional masks (LoF, missense, REVEL, SpliceAI,

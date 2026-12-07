@@ -16,7 +16,7 @@ no count of 1–20 participants leaves the Workbench, and the scripts that expor
 ```
 workbench/            run inside the All of Us Researcher Workbench (individual-level data)
   config.py           shared paths, Docker images and helpers, loaded by every notebook
-  notebooks/          00–13, in order
+  notebooks/          00–12, in order
   scripts/            helper scripts called by the notebooks and dsub jobs
 analysis/             run on summary-level results outside the Workbench
   01_meta_analysis/   … 08_figures/
@@ -35,18 +35,17 @@ documented at the top of each script.
 |---|---|---|
 | `00_setup` | – | dsub (Google Batch) and the `aou_dsub` wrapper; copies `scripts/` to the workspace bucket |
 | `01_phenotypes` | Phenotypes | AUD cases and controls from EHR, survey and drug data; inpatient/outpatient cohort for AUD-R |
-| `02_ancestry_pca` | Samples and variants | ancestry-group sample lists, ancestry outliers (Mahalanobis distance), FlashPCA2 PCs |
-| `03_covariates` | Samples and variants; Association analysis | covariates, keep files, phenotype file |
-| `04_gwas` | Samples and variants; Association analysis | WGS variant QC per group, REGENIE steps 1 and 2, variant map (METAL key, dbSNP 156 rsIDs, hg19), annotation |
-| `05_meta_analysis` | Harmonisation and meta-analysis | METAL inputs and meta-analyses within ancestry and across ancestries, post-meta-analysis QC |
-| `06_variant_annotation` | Rare-variant gene-based tests | VAT-based masks; exome PLINK files (Hail) |
-| `07_gene_based_regenie` | Rare-variant gene-based tests | REGENIE gene-based tests per group |
-| `08_gene_based_saige` | Rare-variant gene-based tests | SAIGE-GENE+ per group |
-| `09_gene_based_meta` | Rare-variant gene-based tests | REMETA and Meta-SAIGE across groups |
-| `10_ld_reference` | Heritability and genetic correlation; Fine-mapping | AoU LD reference panels and LD scores (LDSC, cov-LDSC) |
-| `11_finemapping` | Fine-mapping; Gene mapping and prioritisation | SuSiE-RSS with PolyFun priors and AoU LD; SuSiEx; AoU-alone SuSiE-RSS; rare-variant look-up of candidate genes |
-| `12_polygenic_scores` | Polygenic scores | scoring and evaluation in AoU target groups |
-| `13_table1` | Table 1 | age and sex of the analysed participants (aggregate only) |
+| `02_covariates` | Samples and variants; Association analysis | covariates (within-group PCs from the POP-MaD pipeline, sex ploidy, age at sampling, deprivation index), keep files, phenotype file |
+| `03_gwas` | Samples and variants; Association analysis | WGS QC per group, REGENIE steps 1 and 2, variant map (METAL key, dbSNP 156 rsIDs, hg19), annotation |
+| `04_meta_analysis` | Harmonisation and meta-analysis | METAL inputs and meta-analyses within ancestry and across ancestries, post-meta-analysis QC |
+| `05_variant_annotation` | Rare-variant gene-based tests | VAT-based masks; exome PLINK files (Hail) |
+| `06_gene_based_regenie` | Rare-variant gene-based tests | REGENIE gene-based tests per group |
+| `07_gene_based_saige` | Rare-variant gene-based tests | SAIGE-GENE+ per group |
+| `08_gene_based_meta` | Rare-variant gene-based tests | REMETA and Meta-SAIGE across groups |
+| `09_ld_reference` | Heritability and genetic correlation; Fine-mapping | AoU LD reference panels and LD scores (LDSC, cov-LDSC) |
+| `10_finemapping` | Fine-mapping; Gene mapping and prioritisation | SuSiE-RSS with PolyFun priors and AoU LD; SuSiEx; AoU-alone SuSiE-RSS; rare-variant look-up of candidate genes |
+| `11_polygenic_scores` | Polygenic scores | scoring and evaluation in AoU target groups |
+| `12_table1` | Table 1 | age and sex of the analysed participants (aggregate only) |
 
 ## Analyses outside the Workbench
 
@@ -65,11 +64,12 @@ Each script starts with a header giving its inputs, outputs and usage.
 
 ## Software
 
-REGENIE v4.0; SAIGE/SAIGE-GENE+ 1.5.1; REMETA v0.11.2; Meta-SAIGE (commit e3c76a2); PLINK 2.0 and 1.9; FlashPCA2;
+REGENIE v4.0; SAIGE/SAIGE-GENE+ 1.5.1; REMETA v0.11.2; Meta-SAIGE (commit e3c76a2); PLINK 2.0 and 1.9;
 Hail 0.2.137; METAL 2011-03-25 (2020-05-05 for the OVERLAP sensitivity analysis); GCTA 1.95.3; GCTB 2.5.5;
 LDSC 1.0.1 and cov-LDSC; Popcorn (Python 3 port); PolyFun; susieR; SuSiEx; colocboost 1.0.10; coloc; SMR 1.03;
 FUSION; pyfocus 0.802; MAGMA 1.10 and H-MAGMA; PoPS 0.2; FLAMES 1.1.3; Ensembl VEP (REST); dsub 0.5.5;
-Python 3 (pandas, numpy, scipy, statsmodels, matplotlib, liftover) and R 4.5. Reference data and versions are listed
+Python 3 (pandas, numpy, scipy, statsmodels, matplotlib, liftover) and R 4.5. Ancestry outliers and within-group
+PCs come from the POP-MaD pipeline (Singh et al. 2025), which is not part of this repository. Reference data and versions are listed
 in the paper's Supplementary Information. Docker images: `docker/` (LDSC, REMETA, Meta-SAIGE) and the REGENIE, PLINK
 and SAIGE images named in `workbench/config.py`.
 
