@@ -1,0 +1,522 @@
+SNP	label	source
+chr2:27427062:T:G	rs1728911	curated
+rs1728911	rs1728911	curated
+chr2:162331330:A:G	GCA (rs75629719)	curated
+rs75629719	GCA (rs75629719)	curated
+chr2:100228626:A:G	rs6542920	curated
+rs6542920	rs6542920	curated
+chr4:39396050:G:A	rs7662509	curated
+rs7662509	rs7662509	curated
+chr4:39417345:G:A	KLB (rs35538052)	curated
+rs35538052	KLB (rs35538052)	curated
+chr4:39413373:A:G	KLB (rs11940694)	curated
+rs11940694	KLB (rs11940694)	curated
+chr4:99318162:T:C	ADH1B (rs1229984)	curated
+rs1229984	ADH1B (rs1229984)	curated
+chr4:99307860:G:A	ADH1B (rs2066702)	curated
+rs2066702	ADH1B (rs2066702)	curated
+chr6:26483682:A:C	rs12525684	curated
+rs12525684	rs12525684	curated
+chr7:143396079:T:A	EPHA1 (rs11762334)	curated
+rs11762334	EPHA1 (rs11762334)	curated
+chr9:96493326:G:A	CDC14B (rs6477495)	curated
+rs6477495	CDC14B (rs6477495)	curated
+chr10:63263982:A:ACT	JMJD1C (rs758099668)	curated
+rs758099668	JMJD1C (rs758099668)	curated
+chr10:123359679:CA:C	LINC02641 (rs11284854)	curated
+rs11284854	LINC02641 (rs11284854)	curated
+chr12:1348692:T:TA	ERC1 (rs79204701)	curated
+rs79204701	ERC1 (rs79204701)	curated
+chr12:64585601:C:CT	RASSF3 (rs35374871)	curated
+rs35374871	RASSF3 (rs35374871)	curated
+chr7:117198524:C:T	ST7 (rs138798329)	curated
+rs138798329	ST7 (rs138798329)	curated
+chr11:3813377:C:T	PGAP2 (rs58078506)	curated
+rs58078506	PGAP2 (rs58078506)	curated
+chr11:4926224:C:CA	MMP26 (rs150540410)	curated
+rs150540410	MMP26 (rs150540410)	curated
+chr17:1203433:G:GGGGC	ABR (rs1447812180)	curated
+rs1447812180	ABR (rs1447812180)	curated
+chr9:120304430:C:CCGTCTTGGCTCACTGCAA	chr9:120304430:C:CCGTCTTGGCTCACTGCAA	curated
+chr9:14565309:C:T	rs7848106	curated
+rs7848106	rs7848106	curated
+chr11:57544838:A:ATT	rs766314304	curated
+rs766314304	rs766314304	curated
+chr12:99088838:G:GT	ANKS1B (rs386377539)	curated
+rs386377539	ANKS1B (rs386377539)	curated
+chr18:42332026:G:A	LINC00907 (rs8090017)	curated
+rs8090017	LINC00907 (rs8090017)	curated
+chr2:41286995:C:T	rs12623989	curated
+rs12623989	rs12623989	curated
+chr2:76527484:CAT:C	rs111541796	curated
+rs111541796	rs111541796	curated
+chr11:5227002:T:A	HBB (rs334)	curated
+rs334	HBB (rs334)	curated
+chr3:187839289:T:G	rs6802217	curated
+rs6802217	rs6802217	curated
+chr19:18222107:G:A	PDE4C (rs115826530)	curated
+rs115826530	PDE4C (rs115826530)	curated
+chr11:7695615:C:G	OVCH2 (rs3925027)	curated
+rs3925027	OVCH2 (rs3925027)	curated
+chr2:37345231:GGGGCCGCTA:G	QPCT (rs531113539)	curated
+rs531113539	QPCT (rs531113539)	curated
+chr3:113978194:G:A	CCDC191 (rs149961381)	curated
+rs149961381	CCDC191 (rs149961381)	curated
+chr19:12782678:C:A	HOOK2 (rs180835363)	curated
+rs180835363	HOOK2 (rs180835363)	curated
+chr1:245304699:C:A	KIF26B (rs80286861)	curated
+rs80286861	KIF26B (rs80286861)	curated
+chr5:140700582:C:T	ZMAT2 (rs149737350)	curated
+rs149737350	ZMAT2 (rs149737350)	curated
+chr12:106075318:C:G	NUAK1 (rs79459440)	curated
+rs79459440	NUAK1 (rs79459440)	curated
+chr18:15368274:G:T	rs200619365	curated
+rs200619365	rs200619365	curated
+chr22:36879513:G:A	rs3959633	curated
+rs3959633	rs3959633	curated
+chr3:170076563:T:C	GPR160 (rs1290661)	curated
+rs1290661	GPR160 (rs1290661)	curated
+chr5:120768910:G:A	rs73786821	curated
+rs73786821	rs73786821	curated
+chr11:6615669:G:C	TPP1 (rs1800745)	curated
+rs1800745	TPP1 (rs1800745)	curated
+chr9:107692288:T:TACACACAC	rs1564103375	curated
+rs1564103375	rs1564103375	curated
+chr15:39696870:CTGTGTGTGTGTGTGTGTG:C	FSIP1 (rs67940382)	curated
+rs67940382	FSIP1 (rs67940382)	curated
+chr16:12551991:G:T	SNX29 (rs7187812)	curated
+rs7187812	SNX29 (rs7187812)	curated
+chr18:408611:G:GA	COLEC12 (rs34131281)	curated
+rs34131281	COLEC12 (rs34131281)	curated
+chr7:117166049:C:T	ST7 (rs145179853)	curated
+rs145179853	ST7 (rs145179853)	curated
+chr12:102606763:G:T	rs545687162	curated
+rs545687162	rs545687162	curated
+chr9:96402619:A:AT	ZNF367 (rs61651699)	curated
+rs61651699	ZNF367 (rs61651699)	curated
+chr2:33764518:G:GTT	rs35542668	curated
+rs35542668	rs35542668	curated
+chr1:189729448:G:A	rs6661238	curated
+rs6661238	rs6661238	curated
+chr2:114465151:C:T	DPP10 (rs10496463)	curated
+rs10496463	DPP10 (rs10496463)	curated
+chr7:141558250:G:A	AGK (rs113394694)	curated
+rs113394694	AGK (rs113394694)	curated
+chr7:140719072:C:G	NDUFB2 (rs77409535)	curated
+rs77409535	NDUFB2 (rs77409535)	curated
+chr3:5570437:T:C	rs146629949	curated
+rs146629949	rs146629949	curated
+chr12:64608717:C:T	RASSF3 (rs146430180)	curated
+rs146430180	RASSF3 (rs146430180)	curated
+chr12:45685111:T:C	rs79662325	curated
+rs79662325	rs79662325	curated
+chr16:49794021:GTCTCTCTCTC:G	ZNF423 (rs5816660)	curated
+rs5816660	ZNF423 (rs5816660)	curated
+chr1:189744633:G:A	rs116385436	curated
+rs116385436	rs116385436	curated
+chr22:41958358:G:A	LINC00634 (rs73885869)	curated
+rs73885869	LINC00634 (rs73885869)	curated
+chr4:39412160:G:A	KLB (rs28712821)	curated
+rs28712821	KLB (rs28712821)	curated
+chr3:49478917:G:A	DAG1 (rs9809237)	curated
+rs9809237	DAG1 (rs9809237)	curated
+chr9:129935121:AT:A	FNBP1 (rs11410932)	curated
+rs11410932	FNBP1 (rs11410932)	curated
+chr2:61867730:A:T	(rs376913470)	curated
+rs376913470	(rs376913470)	curated
+chr2:162299348:T:C	IFIH1 (rs73971815)	curated
+rs73971815	IFIH1 (rs73971815)	curated
+chr2:162415538:A:G	KCNH7 (rs9287818)	curated
+rs9287818	KCNH7 (rs9287818)	curated
+chr22:43934316:TAA:T	PNPLA3 (rs3083286)	curated
+rs3083286	PNPLA3 (rs3083286)	curated
+rs671	ALDH2 (rs671)	curated
+rs8020365	NRXN3 (rs8020365)	curated
+rs7604559	DPY30/SPAST (rs7604559)	curated
+rs1494284	MARCHF1 (rs1494284)	curated
+rs159544	ZSWIM6 (rs159544)	curated
+rs12776002	CUEDC2/NFKB2 (rs12776002)	curated
+rs4959045	TRIM26 (rs4959045)	curated
+rs16841170	SLC39A10 (rs16841170)	curated
+rs2547123	TMEM38A/NWD1 (rs2547123)	curated
+rs3782886	BRAP (rs3782886)	PAU2 Supplementary Table 1 (same rsID)
+rs13107325	SLC39A8 (rs13107325)	PAU2 Supplementary Table 1 (same rsID)
+rs1260326	GCKR (rs1260326)	PAU2 Supplementary Table 1 (same rsID)
+rs13146907	KLB (rs13146907)	PAU2 Supplementary Table 1 (same locus: lead rs13149518, 18 kb away)
+rs6589386	DRD2 (rs6589386)	PAU2 Supplementary Table 1 (same locus: lead rs61687445, 6 kb away)
+rs1421085	FTO (rs1421085)	PAU2 Supplementary Table 1 (same rsID)
+rs472140	RP11-89K21.1 (rs472140)	PAU2 Supplementary Table 1 (same rsID)
+rs35942385	ARHGAP15 (rs35942385)	PAU2 Supplementary Table 1 (same locus: lead rs13024996, 17 kb away)
+rs4936651	SORL1 (rs4936651)	PAU2 Supplementary Table 1 (same locus: lead rs7937768, 0 kb away)
+rs34488670	SEMA6D (rs34488670)	PAU2 Supplementary Table 1 (same rsID)
+rs6809204	NICN1 (rs6809204)	PAU2 Supplementary Table 1 (same locus: lead rs1464569, 91 kb away)
+rs2696884	CNOT4 (rs2696884)	PAU2 Supplementary Table 1 (same rsID)
+rs7912192	RP11-655H13.2 (rs7912192)	PAU2 Supplementary Table 1 (same rsID)
+rs543725	CTNND1 (rs543725)	PAU2 Supplementary Table 1 (same locus: lead rs371206899, 39 kb away)
+rs60612094	TBX6 (rs60612094)	PAU2 Supplementary Table 1 (same locus: lead rs8060511, 56 kb away)
+rs2310819	PDE4B (rs2310819)	PAU2 Supplementary Table 1 (same locus: lead rs12743648, 12 kb away)
+rs1822717	RP11-32K4.1 (rs1822717)	PAU2 Supplementary Table 1 (same rsID)
+rs439523	RASIP1 (rs439523)	PAU2 Supplementary Table 1 (same rsID)
+rs1155397	AC068610.5 (rs1155397)	PAU2 Supplementary Table 1 (same rsID)
+rs2683632	VRK2 (rs2683632)	PAU2 Supplementary Table 1 (same locus: lead rs2717039, 53 kb away)
+rs10630359	ARID4A (rs10630359)	PAU2 Supplementary Table 1 (same rsID)
+rs766406	HIST1H3PS1 (rs766406)	PAU2 Supplementary Table 1 (same rsID)
+rs2022028	RP4-675G8.2 (rs2022028)	PAU2 Supplementary Table 1 (same rsID)
+rs854784	MYO15A (rs854784)	PAU2 Supplementary Table 1 (same rsID)
+rs4546191	RP11-371F15.3 (rs4546191)	PAU2 Supplementary Table 1 (same rsID)
+rs3781624	AGBL2 (rs3781624)	PAU2 Supplementary Table 1 (same locus: lead rs7107356, 233 kb away)
+rs13102826	INPP4B (rs13102826)	PAU2 Supplementary Table 1 (same rsID)
+rs2576589	RP11-17A4.2 (rs2576589)	PAU2 Supplementary Table 1 (same rsID)
+rs760774045	ARHGAP40 (rs760774045)	PAU2 Supplementary Table 1 (same locus: lead rs11468270, 0 kb away)
+rs4761975	SLC4A8 (rs4761975)	PAU2 Supplementary Table 1 (same locus: lead rs10876186, 4 kb away)
+rs4838249	RP11-184B22.2 (rs4838249)	PAU2 Supplementary Table 1 (same locus: lead rs7870475, 223 kb away)
+rs59899558	LINC00433 (rs59899558)	PAU2 Supplementary Table 1 (same rsID)
+rs6449591	KIF2A (rs6449591)	PAU2 Supplementary Table 1 (same rsID)
+rs7531138	DPYD (rs7531138)	PAU2 Supplementary Table 1 (same rsID)
+rs1921035	ACSS3 (rs1921035)	PAU2 Supplementary Table 1 (same locus: lead rs12826108, 1 kb away)
+rs72859290	snoU13 (rs72859290)	PAU2 Supplementary Table 1 (same rsID)
+rs12620018	NAT8 (rs12620018)	PAU2 Supplementary Table 1 (same locus: lead rs6546862, 46 kb away)
+rs2098112	DPP6 (rs2098112)	PAU2 Supplementary Table 1 (same rsID)
+rs1120979	RP4-598G3.1 (rs1120979)	PAU2 Supplementary Table 1 (same locus: lead rs6689226, 2 kb away)
+rs13276082	XPO7 (rs13276082)	PAU2 Supplementary Table 1 (same rsID)
+rs6442644	AC091493.2 (rs6442644)	PAU2 Supplementary Table 1 (same locus: lead rs71268403, 110 kb away)
+rs2904783	HLA-C (rs2904783)	PAU2 Supplementary Table 1 (same locus: lead rs9264670, 220 kb away)
+rs850254	OTX2-AS1 (rs850254)	PAU2 Supplementary Table 1 (same rsID)
+rs757375	NF1 (rs757375)	PAU2 Supplementary Table 1 (same locus: lead rs8067440, 10 kb away)
+rs1291854	CELF2 (rs1291854)	PAU2 Supplementary Table 1 (same rsID)
+rs9302094	HS6ST3 (rs9302094)	PAU2 Supplementary Table 1 (same rsID)
+rs1405238	BCL11B (rs1405238)	PAU2 Supplementary Table 1 (same locus: lead rs2664299, 8 kb away)
+rs2059924	ZNF804A (rs2059924)	PAU2 Supplementary Table 1 (same locus: lead rs56213902, 0 kb away)
+rs7272308	SLC9A8 (rs7272308)	PAU2 Supplementary Table 1 (same locus: lead rs76728843, 128 kb away)
+rs456205	BRD3 (rs456205)	PAU2 Supplementary Table 1 (same locus: lead rs460888, 2 kb away)
+11:64135541_GTC_G	RPS6KA4 (11:64135541_GTC_G)	PAU2 Supplementary Table 1 (same locus: lead rs3217512, 0 kb away)
+rs6421482	PDE4B (rs6421482)	PAU2 Supplementary Table 1 (lead SNP)
+rs12048727	ZRANB2-AS2 (rs12048727)	PAU2 Supplementary Table 1 (lead SNP)
+rs12031120	RP4-598G3.1 (rs12031120)	PAU2 Supplementary Table 1 (lead SNP)
+rs10753661	LMX1A (rs10753661)	PAU2 Supplementary Table 1 (lead SNP)
+rs10912807	RABGAP1L (rs10912807)	PAU2 Supplementary Table 1 (lead SNP)
+rs10797739	CACNA1E (rs10797739)	PAU2 Supplementary Table 1 (lead SNP)
+rs75120545	AC019129.1 (rs75120545)	PAU2 Supplementary Table 1 (lead SNP)
+rs1518394	VRK2 (rs1518394)	PAU2 Supplementary Table 1 (lead SNP)
+rs6546862	NAT8 (rs6546862)	PAU2 Supplementary Table 1 (lead SNP)
+rs3953834	AC018880.2 (rs3953834)	PAU2 Supplementary Table 1 (lead SNP)
+rs2375518	THSD7B (rs2375518)	PAU2 Supplementary Table 1 (lead SNP)
+rs13024996	ARHGAP15 (rs13024996)	PAU2 Supplementary Table 1 (lead SNP)
+rs71268403	AC091493.2 (rs71268403)	PAU2 Supplementary Table 1 (lead SNP)
+rs9835977	AC144521.1 (rs9835977)	PAU2 Supplementary Table 1 (lead SNP)
+rs66518420	DAG1 (rs66518420)	PAU2 Supplementary Table 1 (lead SNP)
+rs1368742	CADM2 (rs1368742)	PAU2 Supplementary Table 1 (lead SNP)
+rs16859408	ZIC4 (rs16859408)	PAU2 Supplementary Table 1 (lead SNP)
+rs698988	RSRC1 (rs698988)	PAU2 Supplementary Table 1 (lead SNP)
+rs13149518	KLB (rs13149518)	PAU2 Supplementary Table 1 (lead SNP)
+rs713287	GABRA4 (rs713287)	PAU2 Supplementary Table 1 (lead SNP)
+rs6841654	LINC01094 (rs6841654)	PAU2 Supplementary Table 1 (lead SNP)
+rs75967634	ADH1B (rs75967634)	PAU2 Supplementary Table 1 (lead SNP)
+rs56009681	ADH1C (rs56009681)	PAU2 Supplementary Table 1 (lead SNP)
+rs10032906	ADH1C (rs10032906)	PAU2 Supplementary Table 1 (lead SNP)
+rs2245405	FAM114A2 (rs2245405)	PAU2 Supplementary Table 1 (lead SNP)
+rs4413606	RNU6-1259P (rs4413606)	PAU2 Supplementary Table 1 (lead SNP)
+rs9372196	RP3-354J5.3 (rs9372196)	PAU2 Supplementary Table 1 (lead SNP)
+rs2699453	RAPGEF5 (rs2699453)	PAU2 Supplementary Table 1 (lead SNP)
+rs7787380	CALN1 (rs7787380)	PAU2 Supplementary Table 1 (lead SNP)
+rs13225450	BCL7B (rs13225450)	PAU2 Supplementary Table 1 (lead SNP)
+rs41301394	POR (rs41301394)	PAU2 Supplementary Table 1 (lead SNP)
+rs10447987	CSMD3 (rs10447987)	PAU2 Supplementary Table 1 (lead SNP)
+rs142670988	TSNARE1 (rs142670988)	PAU2 Supplementary Table 1 (lead SNP)
+rs7870475	RP11-184B22.2 (rs7870475)	PAU2 Supplementary Table 1 (lead SNP)
+rs460888	BRD3 (rs460888)	PAU2 Supplementary Table 1 (lead SNP)
+rs11190658	PAX2 (rs11190658)	PAU2 Supplementary Table 1 (lead SNP)
+rs6265	BDNF (rs6265)	PAU2 Supplementary Table 1 (lead SNP)
+rs34338716	RP11-313M3.1 (rs34338716)	PAU2 Supplementary Table 1 (lead SNP)
+rs7107356	AGBL2 (rs7107356)	PAU2 Supplementary Table 1 (lead SNP)
+rs371206899	CTNND1 (rs371206899)	PAU2 Supplementary Table 1 (lead SNP)
+rs3217512	RPS6KA4 (rs3217512)	PAU2 Supplementary Table 1 (lead SNP)
+rs9919557	NCAM1 (rs9919557)	PAU2 Supplementary Table 1 (lead SNP)
+rs34632468	DRD2 (rs34632468)	PAU2 Supplementary Table 1 (lead SNP)
+rs61687445	DRD2 (rs61687445)	PAU2 Supplementary Table 1 (lead SNP)
+rs61904960	TMPRSS5 (rs61904960)	PAU2 Supplementary Table 1 (lead SNP)
+rs11215405	CADM1 (rs11215405)	PAU2 Supplementary Table 1 (lead SNP)
+rs7937768	SORL1 (rs7937768)	PAU2 Supplementary Table 1 (lead SNP)
+rs2159102	CACNA1C (rs2159102)	PAU2 Supplementary Table 1 (lead SNP)
+rs7301932	SLC4A8 (rs7301932)	PAU2 Supplementary Table 1 (lead SNP)
+rs12826108	ACSS3 (rs12826108)	PAU2 Supplementary Table 1 (lead SNP)
+rs2664299	BCL11B (rs2664299)	PAU2 Supplementary Table 1 (lead SNP)
+rs12885018	PPP1R13B (rs12885018)	PAU2 Supplementary Table 1 (lead SNP)
+rs72768664	TNRC6A (rs72768664)	PAU2 Supplementary Table 1 (lead SNP)
+rs73530179	YPEL3 (rs73530179)	PAU2 Supplementary Table 1 (lead SNP)
+rs28562191	FTO (rs28562191)	PAU2 Supplementary Table 1 (lead SNP)
+rs825704	CTD-2009A10.1 (rs825704)	PAU2 Supplementary Table 1 (lead SNP)
+rs8067440	NF1 (rs8067440)	PAU2 Supplementary Table 1 (lead SNP)
+rs62061734	MAPT (rs62061734)	PAU2 Supplementary Table 1 (lead SNP)
+rs11468270	ARHGAP40 (rs11468270)	PAU2 Supplementary Table 1 (lead SNP)
+rs132902	TEF (rs132902)	PAU2 Supplementary Table 1 (lead SNP)
+rs2301767	ERI3 (rs2301767)	PAU2 Supplementary Table 1 (lead SNP)
+rs12743648	PDE4B (rs12743648)	PAU2 Supplementary Table 1 (lead SNP)
+rs6689226	RP4-598G3.1 (rs6689226)	PAU2 Supplementary Table 1 (lead SNP)
+rs12354219	DPYD (rs12354219)	PAU2 Supplementary Table 1 (lead SNP)
+rs2717039	VRK2 (rs2717039)	PAU2 Supplementary Table 1 (lead SNP)
+rs7558944	ALMS1 (rs7558944)	PAU2 Supplementary Table 1 (lead SNP)
+rs264953	AC018880.2 (rs264953)	PAU2 Supplementary Table 1 (lead SNP)
+rs56213902	ZNF804A (rs56213902)	PAU2 Supplementary Table 1 (lead SNP)
+rs2176040	AC068138.1 (rs2176040)	PAU2 Supplementary Table 1 (lead SNP)
+rs4432663	AC144521.1 (rs4432663)	PAU2 Supplementary Table 1 (lead SNP)
+rs1464569	NICN1 (rs1464569)	PAU2 Supplementary Table 1 (lead SNP)
+rs6774985	CADM2 (rs6774985)	PAU2 Supplementary Table 1 (lead SNP)
+rs1193536	RSRC1 (rs1193536)	PAU2 Supplementary Table 1 (lead SNP)
+rs7686610	KLB (rs7686610)	PAU2 Supplementary Table 1 (lead SNP)
+rs1512139	GABRA4 (rs1512139)	PAU2 Supplementary Table 1 (lead SNP)
+rs2270970	RP11-622J8.1 (rs2270970)	PAU2 Supplementary Table 1 (lead SNP)
+rs13124636	ADGRL3 (rs13124636)	PAU2 Supplementary Table 1 (lead SNP)
+rs34092683	LINC01094 (rs34092683)	PAU2 Supplementary Table 1 (lead SNP)
+rs62307322	ADH1C (rs62307322)	PAU2 Supplementary Table 1 (lead SNP)
+rs7655784	RP11-371F15.3 (rs7655784)	PAU2 Supplementary Table 1 (lead SNP)
+rs7441741	INPP4B (rs7441741)	PAU2 Supplementary Table 1 (lead SNP)
+rs2560038	AC091962.3 (rs2560038)	PAU2 Supplementary Table 1 (lead SNP)
+rs9264670	HLA-C (rs9264670)	PAU2 Supplementary Table 1 (lead SNP)
+rs1799971	OPRM1 (rs1799971)	PAU2 Supplementary Table 1 (lead SNP)
+rs2944794	CALN1 (rs2944794)	PAU2 Supplementary Table 1 (lead SNP)
+rs13235543	MLXIPL (rs13235543)	PAU2 Supplementary Table 1 (lead SNP)
+rs3815455	POR (rs3815455)	PAU2 Supplementary Table 1 (lead SNP)
+rs2551767	CNOT4 (rs2551767)	PAU2 Supplementary Table 1 (lead SNP)
+rs11774587	CSMD1 (rs11774587)	PAU2 Supplementary Table 1 (lead SNP)
+rs2291317	XPO7 (rs2291317)	PAU2 Supplementary Table 1 (lead SNP)
+rs2942194	SLC25A37 (rs2942194)	PAU2 Supplementary Table 1 (lead SNP)
+rs2582405	RP11-17A4.2 (rs2582405)	PAU2 Supplementary Table 1 (lead SNP)
+rs791405	RP11-32K4.1 (rs791405)	PAU2 Supplementary Table 1 (lead SNP)
+rs9297901	RUNX1T1 (rs9297901)	PAU2 Supplementary Table 1 (lead SNP)
+rs7014279	TSNARE1 (rs7014279)	PAU2 Supplementary Table 1 (lead SNP)
+rs2841329	RP11-184B22.2 (rs2841329)	PAU2 Supplementary Table 1 (lead SNP)
+rs2520100	BRD3 (rs2520100)	PAU2 Supplementary Table 1 (lead SNP)
+rs7915937	GAPDHP21 (rs7915937)	PAU2 Supplementary Table 1 (lead SNP)
+rs60019180	PAX2 (rs60019180)	PAU2 Supplementary Table 1 (lead SNP)
+rs6584898	RP11-655H13.2 (rs6584898)	PAU2 Supplementary Table 1 (lead SNP)
+rs631791	OR5AZ1P (rs631791)	PAU2 Supplementary Table 1 (lead SNP)
+rs7933981	DRD2 (rs7933981)	PAU2 Supplementary Table 1 (lead SNP)
+rs61904979	TMPRSS5 (rs61904979)	PAU2 Supplementary Table 1 (lead SNP)
+rs10790112	snoU13 (rs10790112)	PAU2 Supplementary Table 1 (lead SNP)
+rs6589894	SORL1 (rs6589894)	PAU2 Supplementary Table 1 (lead SNP)
+rs10876186	SLC4A8 (rs10876186)	PAU2 Supplementary Table 1 (lead SNP)
+rs12875334	DNAJA1P1 (rs12875334)	PAU2 Supplementary Table 1 (lead SNP)
+rs4885633	NDFIP2-AS1 (rs4885633)	PAU2 Supplementary Table 1 (lead SNP)
+rs148470637	LINC00433 (rs148470637)	PAU2 Supplementary Table 1 (lead SNP)
+rs12879871	FAM177A1 (rs12879871)	PAU2 Supplementary Table 1 (lead SNP)
+rs17781288	CTD-2298J14.2 (rs17781288)	PAU2 Supplementary Table 1 (lead SNP)
+rs11461912	C14orf37 (rs11461912)	PAU2 Supplementary Table 1 (lead SNP)
+rs12588797	PPP1R13B (rs12588797)	PAU2 Supplementary Table 1 (lead SNP)
+rs72770409	TNRC6A (rs72770409)	PAU2 Supplementary Table 1 (lead SNP)
+rs8060511	TBX6 (rs8060511)	PAU2 Supplementary Table 1 (lead SNP)
+rs2967262	RP11-98C8.1 (rs2967262)	PAU2 Supplementary Table 1 (lead SNP)
+rs4143866	GINS2 (rs4143866)	PAU2 Supplementary Table 1 (lead SNP)
+rs12943365	NF1 (rs12943365)	PAU2 Supplementary Table 1 (lead SNP)
+rs112572874	MAPT (rs112572874)	PAU2 Supplementary Table 1 (lead SNP)
+rs8085338	RP11-188I24.1 (rs8085338)	PAU2 Supplementary Table 1 (lead SNP)
+rs12458015	TCF4 (rs12458015)	PAU2 Supplementary Table 1 (lead SNP)
+rs12984933	ZNF536 (rs12984933)	PAU2 Supplementary Table 1 (lead SNP)
+rs492602	FUT2 (rs492602)	PAU2 Supplementary Table 1 (lead SNP)
+rs403598	HDHD1P3 (rs403598)	PAU2 Supplementary Table 1 (lead SNP)
+rs76728843	SLC9A8 (rs76728843)	PAU2 Supplementary Table 1 (lead SNP)
+rs17842490	UPB1 (rs17842490)	PAU2 Supplementary Table 1 (lead SNP)
+rs202627	TOB2 (rs202627)	PAU2 Supplementary Table 1 (lead SNP)
+rs12677811	RP11-495O10.1 (rs12677811)	PAU2 Supplementary Table 1 (lead SNP)
+rs12639940	KLB (rs12639940)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4953152	SIX3 (rs4953152)	nearest protein-coding gene (RefSeq Select, hg38)
+rs13428598	ARHGAP15 (rs13428598)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11600169	ZDHHC5 (rs11600169)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2718167	CNOT4 (rs2718167)	nearest protein-coding gene (RefSeq Select, hg38)
+rs973579	RASIP1 (rs973579)	nearest protein-coding gene (RefSeq Select, hg38)
+rs71189933	SLC32A1 (rs71189933)	nearest protein-coding gene (RefSeq Select, hg38)
+rs467387	BRD3 (rs467387)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12145432	LRRIQ3 (rs12145432)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2485651	KLF18 (rs2485651)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4144892	NCAM1 (rs4144892)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7855700	PPP6C (rs7855700)	nearest protein-coding gene (RefSeq Select, hg38)
+rs80313480	NEGR1 (rs80313480)	nearest protein-coding gene (RefSeq Select, hg38)
+rs13538	NAT8 (rs13538)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1515110	IRS1 (rs1515110)	nearest protein-coding gene (RefSeq Select, hg38)
+rs61535927	NOCT (rs61535927)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6119904	NOL4L (rs6119904)	nearest protein-coding gene (RefSeq Select, hg38)
+rs117623407	TSHZ3 (rs117623407)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1737333	QKI (rs1737333)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11625649	KIF26A (rs11625649)	nearest protein-coding gene (RefSeq Select, hg38)
+rs62010177	BTBD1 (rs62010177)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4636204	XPO7 (rs4636204)	nearest protein-coding gene (RefSeq Select, hg38)
+rs173946	SMIM15 (rs173946)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10835372	METTL15 (rs10835372)	nearest protein-coding gene (RefSeq Select, hg38)
+rs57761252	TANK (rs57761252)	nearest protein-coding gene (RefSeq Select, hg38)
+rs61990289	LRFN5 (rs61990289)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4885634	NDFIP2 (rs4885634)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6460047	MLXIPL (rs6460047)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2891794	ACTN2 (rs2891794)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4657405	LMX1A (rs4657405)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2435204	MAPT (rs2435204)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7985691	HS6ST3 (rs7985691)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4841133	PPP1R3B (rs4841133)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7127254	CREB3L1 (rs7127254)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9848614	SATB1 (rs9848614)	nearest protein-coding gene (RefSeq Select, hg38)
+rs62265398	GBE1 (rs62265398)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12919399	CDH11 (rs12919399)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10080	NRP1 (rs10080)	nearest protein-coding gene (RefSeq Select, hg38)
+rs112502508	BCDIN3D (rs112502508)	nearest protein-coding gene (RefSeq Select, hg38)
+rs59137082	LEMD2 (rs59137082)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12524465	PKHD1 (rs12524465)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1561296	SPATS2L (rs1561296)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2219898	CSMD3 (rs2219898)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1941953	CELF4 (rs1941953)	nearest protein-coding gene (RefSeq Select, hg38)
+rs488686	NAALADL1 (rs488686)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4454799	SPPL3 (rs4454799)	nearest protein-coding gene (RefSeq Select, hg38)
+rs17812877	ADCY2 (rs17812877)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2002094	SSH2 (rs2002094)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1526480	BARHL2 (rs1526480)	nearest protein-coding gene (RefSeq Select, hg38)
+rs67040074	SPHKAP (rs67040074)	nearest protein-coding gene (RefSeq Select, hg38)
+rs146542417	XPO1 (rs146542417)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7110115	HSD17B12 (rs7110115)	nearest protein-coding gene (RefSeq Select, hg38)
+rs144825998	IFT81 (rs144825998)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10749819	LRRIQ3 (rs10749819)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11163687	TTLL7 (rs11163687)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10718577	CCDC174 (rs10718577)	nearest protein-coding gene (RefSeq Select, hg38)
+rs71077785	USP4 (rs71077785)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1063280	TRIM15 (rs1063280)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1158193542	CASTOR2 (rs1158193542)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4841132	PPP1R3B (rs4841132)	nearest protein-coding gene (RefSeq Select, hg38)
+rs144102435	FNBP1 (rs144102435)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7929507	CSTF3 (rs7929507)	nearest protein-coding gene (RefSeq Select, hg38)
+rs34972816	KIF26A (rs34972816)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9913299	NARF (rs9913299)	nearest protein-coding gene (RefSeq Select, hg38)
+rs57222585	LRRIQ3 (rs57222585)	nearest protein-coding gene (RefSeq Select, hg38)
+rs34989545	BSN (rs34989545)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2485650	KLF18 (rs2485650)	nearest protein-coding gene (RefSeq Select, hg38)
+rs3132390	TRIM27 (rs3132390)	nearest protein-coding gene (RefSeq Select, hg38)
+rs5876223	PKHD1 (rs5876223)	nearest protein-coding gene (RefSeq Select, hg38)
+rs66553475	TBL2 (rs66553475)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11366076	CNTLN (rs11366076)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9927317	FTO (rs9927317)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10596854	IRX3 (rs10596854)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2842179	SZT2 (rs2842179)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1354060	PDE4B (rs1354060)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7517355	LRRIQ3 (rs7517355)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2389024	ADGRL4 (rs2389024)	nearest protein-coding gene (RefSeq Select, hg38)
+rs141824701	TTLL7 (rs141824701)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12129397	DPYD (rs12129397)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6737500	DPY30 (rs6737500)	nearest protein-coding gene (RefSeq Select, hg38)
+rs35308896	CCDC85A (rs35308896)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2717029	VRK2 (rs2717029)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6744398	NAT8 (rs6744398)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1712861	TSN (rs1712861)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1973045	NFE2L2 (rs1973045)	nearest protein-coding gene (RefSeq Select, hg38)
+rs17431742	ZNF804A (rs17431742)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11411451	SPAG16 (rs11411451)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2943646	IRS1 (rs2943646)	nearest protein-coding gene (RefSeq Select, hg38)
+rs67260454	DAG1 (rs67260454)	nearest protein-coding gene (RefSeq Select, hg38)
+rs421983	CADM2 (rs421983)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11127893	CADM2 (rs11127893)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2722019	ZBTB20 (rs2722019)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1095633	RSRC1 (rs1095633)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10004905	GABRA4 (rs10004905)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11942573	ANXA3 (rs11942573)	nearest protein-coding gene (RefSeq Select, hg38)
+rs13129721	PPP3CA (rs13129721)	nearest protein-coding gene (RefSeq Select, hg38)
+rs79532211	FAM241A (rs79532211)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1443184	INPP4B (rs1443184)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12640114	MARCHF1 (rs12640114)	nearest protein-coding gene (RefSeq Select, hg38)
+rs13180063	PELO (rs13180063)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7709444	ELOVL7 (rs7709444)	nearest protein-coding gene (RefSeq Select, hg38)
+rs58773927	TMEM170B (rs58773927)	nearest protein-coding gene (RefSeq Select, hg38)
+rs71559024	ZNF391 (rs71559024)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4947303	TRIM27 (rs4947303)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9261542	TRIM26 (rs9261542)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2784865	QKI (rs2784865)	nearest protein-coding gene (RefSeq Select, hg38)
+rs80189144	BAZ1B (rs80189144)	nearest protein-coding gene (RefSeq Select, hg38)
+rs691130	LRGUK (rs691130)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2551777	CNOT4 (rs2551777)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2610058	PENK (rs2610058)	nearest protein-coding gene (RefSeq Select, hg38)
+rs13280176	BHLHE22 (rs13280176)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2383971	ZFHX4 (rs2383971)	nearest protein-coding gene (RefSeq Select, hg38)
+rs72671424	RUNX1T1 (rs72671424)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10625280	SLC45A4 (rs10625280)	nearest protein-coding gene (RefSeq Select, hg38)
+rs633533	SCAI (rs633533)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10740118	JMJD1C (rs10740118)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6584500	C10orf95 (rs6584500)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7894525	XPNPEP1 (rs7894525)	nearest protein-coding gene (RefSeq Select, hg38)
+rs112450578	BUB3 (rs112450578)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4411245	CTBP2 (rs4411245)	nearest protein-coding gene (RefSeq Select, hg38)
+rs79621217	STK33 (rs79621217)	nearest protein-coding gene (RefSeq Select, hg38)
+rs34406563	DGKZ (rs34406563)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11601738	RPS6KA4 (rs11601738)	nearest protein-coding gene (RefSeq Select, hg38)
+rs533018	NAALADL1 (rs533018)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1271744	MTMR2 (rs1271744)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7138803	BCDIN3D (rs7138803)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10783447	SLC4A8 (rs10783447)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7953795	ACSS3 (rs7953795)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7992016	PRR20A (rs7992016)	nearest protein-coding gene (RefSeq Select, hg38)
+rs61990288	LRFN5 (rs61990288)	nearest protein-coding gene (RefSeq Select, hg38)
+rs35207089	ARID4A (rs35207089)	nearest protein-coding gene (RefSeq Select, hg38)
+rs73403005	SEMA6D (rs73403005)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11852287	BNC1 (rs11852287)	nearest protein-coding gene (RefSeq Select, hg38)
+rs55942528	SPPL2C (rs55942528)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7256534	ELL (rs7256534)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1108445	NOL4L (rs1108445)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10626111	RALY (rs10626111)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7282639	ADARB1 (rs7282639)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9623534	TCF20 (rs9623534)	nearest protein-coding gene (RefSeq Select, hg38)
+rs58798155	CCDC85A (rs58798155)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6546869	NAT8 (rs6546869)	nearest protein-coding gene (RefSeq Select, hg38)
+rs75139511	SP9 (rs75139511)	nearest protein-coding gene (RefSeq Select, hg38)
+rs17479770	CUL3 (rs17479770)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7716437	ADCY2 (rs7716437)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2523432	MAS1L (rs2523432)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1737332	QKI (rs1737332)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1976665	CSMD3 (rs1976665)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7846466	TRIB1 (rs7846466)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11593382	XPNPEP1 (rs11593382)	nearest protein-coding gene (RefSeq Select, hg38)
+rs76069707	BDNF (rs76069707)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7309358	SLC4A8 (rs7309358)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6490453	KATNAL1 (rs6490453)	nearest protein-coding gene (RefSeq Select, hg38)
+rs112904837	ARID4A (rs112904837)	nearest protein-coding gene (RefSeq Select, hg38)
+rs8033799	SEMA6D (rs8033799)	nearest protein-coding gene (RefSeq Select, hg38)
+rs77527347	MAPT (rs77527347)	nearest protein-coding gene (RefSeq Select, hg38)
+rs68055985	SIX3 (rs68055985)	nearest protein-coding gene (RefSeq Select, hg38)
+rs71080546	IP6K1 (rs71080546)	nearest protein-coding gene (RefSeq Select, hg38)
+rs71190505	SPATA2 (rs71190505)	nearest protein-coding gene (RefSeq Select, hg38)
+rs532104742	KCNH7 (rs532104742)	nearest protein-coding gene (RefSeq Select, hg38)
+rs145071556	CNTNAP2 (rs145071556)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7519259	PDE4B (rs7519259)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2142633	RABGAP1L (rs2142633)	nearest protein-coding gene (RefSeq Select, hg38)
+rs13130794	KLB (rs13130794)	nearest protein-coding gene (RefSeq Select, hg38)
+rs3934797	FAM241A (rs3934797)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1807017	ELOVL7 (rs1807017)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12820589	ETFBKMT (rs12820589)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9530925	NDFIP2 (rs9530925)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9560425	GPC5 (rs9560425)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7172590	BNC1 (rs7172590)	nearest protein-coding gene (RefSeq Select, hg38)
+rs4788211	INO80E (rs4788211)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9953231	CELF4 (rs9953231)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7600173	DPY30 (rs7600173)	nearest protein-coding gene (RefSeq Select, hg38)
+rs13431529	NAT8 (rs13431529)	nearest protein-coding gene (RefSeq Select, hg38)
+rs142823456	KCNH7 (rs142823456)	nearest protein-coding gene (RefSeq Select, hg38)
+rs7566603	NFE2L2 (rs7566603)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6812227	ANXA3 (rs6812227)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9469572	TMEM170B (rs9469572)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1136700	HLA-A (rs1136700)	nearest protein-coding gene (RefSeq Select, hg38)
+rs5883096	HIBADH (rs5883096)	nearest protein-coding gene (RefSeq Select, hg38)
+rs10241267	CHN2 (rs10241267)	nearest protein-coding gene (RefSeq Select, hg38)
+rs369137853	MTPN (rs369137853)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1119707	PENK (rs1119707)	nearest protein-coding gene (RefSeq Select, hg38)
+rs28472969	TSNARE1 (rs28472969)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12347189	LINGO2 (rs12347189)	nearest protein-coding gene (RefSeq Select, hg38)
+rs9591836	PCDH17 (rs9591836)	nearest protein-coding gene (RefSeq Select, hg38)
+rs8002042	NDFIP2 (rs8002042)	nearest protein-coding gene (RefSeq Select, hg38)
+rs1137567	LRFN5 (rs1137567)	nearest protein-coding gene (RefSeq Select, hg38)
+rs17836088	NRXN3 (rs17836088)	nearest protein-coding gene (RefSeq Select, hg38)
+rs113285762	BNC1 (rs113285762)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12928610	INO80E (rs12928610)	nearest protein-coding gene (RefSeq Select, hg38)
+rs80035064	CELF4 (rs80035064)	nearest protein-coding gene (RefSeq Select, hg38)
+rs111406374	GATAD2A (rs111406374)	nearest protein-coding gene (RefSeq Select, hg38)
+rs2838763	ADARB1 (rs2838763)	nearest protein-coding gene (RefSeq Select, hg38)
+rs6425287	RABGAP1L (rs6425287)	nearest protein-coding gene (RefSeq Select, hg38)
+rs72862234	DPY30 (rs72862234)	nearest protein-coding gene (RefSeq Select, hg38)
+rs143354190	TSN (rs143354190)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11920427	CADM2 (rs11920427)	nearest protein-coding gene (RefSeq Select, hg38)
+rs17697397	TMEM170B (rs17697397)	nearest protein-coding gene (RefSeq Select, hg38)
+rs11752353	MLN (rs11752353)	nearest protein-coding gene (RefSeq Select, hg38)
+rs34583541	CSMD3 (rs34583541)	nearest protein-coding gene (RefSeq Select, hg38)
+rs12296477	SLC4A8 (rs12296477)	nearest protein-coding gene (RefSeq Select, hg38)
+rs112415880	MAPT (rs112415880)	nearest protein-coding gene (RefSeq Select, hg38)

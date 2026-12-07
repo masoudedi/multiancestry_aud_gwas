@@ -1,0 +1,8 @@
+rsid	gene	ancestries	risk_lowering_allele	note
+rs1229984	ADH1B	EUR,EAS,AFR,AMR,trans	T	His48Arg (ADH1B*2); T allele protective for AUD
+rs1260326	GCKR	EUR,trans	.	Pro446Leu missense
+rs13107325	SLC39A8	EUR,trans	.	Ala391Thr missense
+rs1421085	FTO	EUR,trans	.	FTO intron (IRX3/IRX5 enhancer)
+rs2066702	ADH1B	AFR,trans	.	Arg370Cys (ADH1B*3), AFR-specific
+rs671	ALDH2	EAS,trans	A	Glu504Lys (ALDH2*2); A allele protective for AUD
+rs3782886	BRAP	EAS	.	ALDH2 region, EAS

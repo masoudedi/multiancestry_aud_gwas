@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# data never belong here
+results/
+resources/
+work/
+*.gz
+*.bgen
+*.bed
+*.bim
+*.fam
+*.pgen
+*.tbl
+# Docker build contexts filled by the commands in each Dockerfile
+docker/ldsc-1.0.1/ldsc/
+docker/meta-saige/src/
+docker/remeta/bin/

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Analysis code: Whole-genome sequencing in a diverse US cohort expands the genetic architecture of alcohol use disorder"
+type: software
+authors:
+  - family-names: Edizadeh
+    given-names: Masoud
+repository-code: "https://github.com/masoudedi/aud-wgs-multiancestry"
+license: MIT
+version: "1.0.0"
+preferred-citation:
+  type: article
+  title: "Whole-genome sequencing in a diverse US cohort expands the genetic architecture of alcohol use disorder"
+  authors:
+    - family-names: Edizadeh
+      given-names: Masoud
+  status: submitted
