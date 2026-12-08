@@ -1,7 +1,5 @@
 # Whole-genome sequencing GWAS of alcohol use disorder in All of Us
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946270.svg)](https://doi.org/10.5281/zenodo.24946270)
-
 Analysis code for *Whole-genome sequencing in a diverse US cohort expands the genetic architecture of alcohol use
 disorder*: GWAS of alcohol use disorder (AUD) in the All of Us Research Program (Controlled Tier v9, short-read WGS),
 meta-analysis with the PAU2 summary statistics (Zhou et al. 2023), and the follow-up
@@ -82,8 +80,8 @@ If you use this code, in whole or in part, or modify or redistribute it, please 
 > *Whole-genome sequencing in a diverse US cohort expands the genetic architecture of alcohol use disorder*
 > (submitted; full reference to be added on publication).
 
-GitHub's "Cite this repository" button gives the reference from `CITATION.cff`. The code is archived at Zenodo,
-https://doi.org/10.5281/zenodo.24946270 (v1.0.0).
+GitHub's "Cite this repository" button gives the reference from `CITATION.cff`. The code is archived at Zenodo
+(DOI to be added).
 
 ## Licence
 
