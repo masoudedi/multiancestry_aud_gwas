@@ -9,6 +9,7 @@ authors:
 repository-code: "https://github.com/masoudedi/multiancestry_aud_gwas"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.24979867"
 date-released: "2026-12-08"
 preferred-citation:
   type: article
