@@ -6,7 +6,7 @@ authors:
   - family-names: Edizadeh
     given-names: Masoud
     orcid: "https://orcid.org/0000-0001-9139-9632"
-repository-code: "https://github.com/masoudedi/aud-wgs-multiancestry"
+repository-code: "https://github.com/masoudedi/multiancestry_aud_gwas"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-08"
